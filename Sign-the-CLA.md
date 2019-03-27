@@ -18,7 +18,7 @@ Signed,
 https://github.com/[your github userid]
 ```
 
-Wait for a Pleeco team member to reply to you with the acknowledgement. You may start opening pull requests for the project you're contributing to but we will only be able to merge your contributions after your signed CLA is confirmed.
+You may start opening pull requests for the project you're contributing to but we will only be able to merge your contributions after your signed CLA is confirmed.
 
 ## Why we doing this?
 This is an important step in assuring that an open source project — any open source project — truly is open source. More specifically, it helps guard against bad actors who contribute to a project only apparently in good faith, and then later make trouble by claiming they weren't really contributing under the project's open source license.

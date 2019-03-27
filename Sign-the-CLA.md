@@ -6,9 +6,11 @@ This page is the step-by-step guide to signing the [Pleeco Contributor License A
 ```
 [date]
 
-I hereby agree to the terms of the attached Contributors License Agreement.
+I hereby agree to the terms of the attached
+Contributors License Agreement.
 
-I furthermore declare that I am free and able to make this agreement and sign this declaration.
+I furthermore declare that I am free and able to make
+this agreement and sign this declaration.
 
 Signed,
 
